@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.DS_Store
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.next-verify
+# Admin data: live copy, leads (personal info), uploads, backups.
+data/
+.vercel
+.env*

@@ -1,0 +1,17 @@
+# What `vercel deploy` must never upload. When this file exists the CLI uses it
+# instead of .gitignore, so everything private or generated is repeated here.
+.git
+node_modules
+.next
+.next-*
+out
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+# Secrets
+.env*
+# Admin data: live copy, leads (personal info), uploads, backups.
+data/
+# Local test data (synthetic)
+.testdata/

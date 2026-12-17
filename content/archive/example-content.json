@@ -1,0 +1,448 @@
+{
+  "note": "Example content shipped with the original template. Not true of this business. Kept for reference only; never publish as client work.",
+  "projects": [
+    {
+      "slug": "paragraph-coffee",
+      "client": "PARAGRAPH COFFEE",
+      "niche": "HOSPITALITY",
+      "suburb": "Surry Hills",
+      "state": "NSW",
+      "year": "2025",
+      "metric": "2.1M VIEWS / 90 DAYS",
+      "headline": "A CAFÉ THAT LOOKS EXPENSIVE",
+      "brief": "A specialty roaster with a queue out the door and an Instagram grid that looked like a different business. They wanted the feed to match the room.",
+      "shot": [
+        "Open-to-close exteriors at blue hour",
+        "Pour and steam macro on prime lenses",
+        "Baristas mid-service, no re-staging",
+        "One 40-second owner talking head"
+      ],
+      "deliverables": "12 reels, 12 hooks, 12 captions, 4 YouTube Shorts reframes",
+      "reels": [
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "The 6am pour"
+        },
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Service, uncut"
+        },
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Owner, 40 seconds"
+        }
+      ],
+      "results": [
+        {
+          "label": "MONTHLY VIEWS",
+          "before": "14K",
+          "after": "2.1M",
+          "delta": "+14,900%"
+        },
+        {
+          "label": "FOLLOWERS",
+          "before": "3,100",
+          "after": "9,800",
+          "delta": "+216%"
+        },
+        {
+          "label": "SAVED POSTS / MO",
+          "before": "90",
+          "after": "4,400",
+          "delta": "+4,789%"
+        },
+        {
+          "label": "WEEKEND COVERS",
+          "before": "310",
+          "after": "470",
+          "delta": "+52%"
+        }
+      ],
+      "resultsNote": ""
+    },
+    {
+      "slug": "forge-athletic",
+      "client": "FORGE ATHLETIC",
+      "niche": "FITNESS",
+      "suburb": "Alexandria",
+      "state": "NSW",
+      "year": "2025",
+      "metric": "88 LEADS / MONTH",
+      "headline": "A GYM SHOT LIKE A FIGHT FILM",
+      "brief": "Boutique strength gym competing with three franchises inside a kilometre. Price was never the problem. Presentation was.",
+      "shot": [
+        "6am class, available light only",
+        "Chalk, bar, breath — 120fps detail",
+        "Coach-to-member coaching moments",
+        "Empty-floor equipment walkthrough"
+      ],
+      "deliverables": "10 reels, 10 hooks, 10 captions, monthly reporting",
+      "reels": [
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "6am, no filter"
+        },
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Bar path"
+        }
+      ],
+      "results": [
+        {
+          "label": "ENQUIRIES / MO",
+          "before": "11",
+          "after": "88",
+          "delta": "+700%"
+        },
+        {
+          "label": "TRIAL BOOKINGS",
+          "before": "7",
+          "after": "41",
+          "delta": "+486%"
+        },
+        {
+          "label": "REACH / MO",
+          "before": "22K",
+          "after": "610K",
+          "delta": "+2,672%"
+        }
+      ],
+      "resultsNote": ""
+    },
+    {
+      "slug": "hold-still-studio",
+      "client": "HOLD STILL",
+      "niche": "BEAUTY",
+      "suburb": "Paddington",
+      "state": "NSW",
+      "year": "2025",
+      "metric": "FULLY BOOKED, 6 WEEKS OUT",
+      "headline": "BEAUTY WITHOUT THE STOCK LOOK",
+      "brief": "A brow and skin studio that reads as clinical in person and generic online. We shot for texture and quiet, not for gloss.",
+      "shot": [
+        "Treatment detail, macro, no faces required",
+        "Product handling on a hard-light table",
+        "Reception and room tour",
+        "Client reaction, one take"
+      ],
+      "deliverables": "8 reels, 8 hooks, 8 captions",
+      "reels": [
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Detail pass"
+        },
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Room tour"
+        }
+      ],
+      "results": [
+        {
+          "label": "BOOKINGS / MO",
+          "before": "132",
+          "after": "204",
+          "delta": "+55%"
+        },
+        {
+          "label": "WAITLIST",
+          "before": "0",
+          "after": "6 WEEKS",
+          "delta": "NEW"
+        },
+        {
+          "label": "PROFILE VISITS",
+          "before": "1.9K",
+          "after": "24K",
+          "delta": "+1,163%"
+        }
+      ],
+      "resultsNote": ""
+    },
+    {
+      "slug": "apex-detail",
+      "client": "APEX DETAIL",
+      "niche": "AUTO",
+      "suburb": "Botany",
+      "state": "NSW",
+      "year": "2024",
+      "metric": "4.6M VIEWS ON ONE REEL",
+      "headline": "PAINT CORRECTION AS CINEMA",
+      "brief": "High-end detailing and PPF. The work is genuinely beautiful up close and nobody could see it.",
+      "shot": [
+        "Swirl-mark before/after under raking light",
+        "Polisher macro at 120fps",
+        "Full reveal drive-out at dusk",
+        "Owner explaining the process"
+      ],
+      "deliverables": "12 reels, 12 hooks, 12 captions, full social management",
+      "reels": [
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "The reveal"
+        },
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Correction pass"
+        }
+      ],
+      "results": [
+        {
+          "label": "TOP REEL",
+          "before": "31K",
+          "after": "4.6M",
+          "delta": "+14,738%"
+        },
+        {
+          "label": "QUOTE REQUESTS",
+          "before": "18",
+          "after": "121",
+          "delta": "+572%"
+        },
+        {
+          "label": "AVG JOB VALUE",
+          "before": "$900",
+          "after": "$2,400",
+          "delta": "+167%"
+        }
+      ],
+      "resultsNote": ""
+    },
+    {
+      "slug": "noon-property",
+      "client": "NOON PROPERTY",
+      "niche": "PROPERTY",
+      "suburb": "Mosman",
+      "state": "NSW",
+      "year": "2025",
+      "metric": "9 DAYS TO OFFER",
+      "headline": "LISTINGS THAT MOVE",
+      "brief": "Prestige agency running the same drone-and-slider template as everyone else on the North Shore.",
+      "shot": [
+        "Golden-hour exterior approach",
+        "Handheld walk-through, single take",
+        "Detail: brass, stone, water",
+        "Agent-to-camera, 30 seconds"
+      ],
+      "deliverables": "6 reels per listing, hooks, captions",
+      "reels": [
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Approach"
+        },
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Walk-through"
+        }
+      ],
+      "results": [
+        {
+          "label": "DAYS ON MARKET",
+          "before": "34",
+          "after": "9",
+          "delta": "-74%"
+        },
+        {
+          "label": "INSPECTION GROUPS",
+          "before": "22",
+          "after": "61",
+          "delta": "+177%"
+        },
+        {
+          "label": "REEL REACH",
+          "before": "8K",
+          "after": "390K",
+          "delta": "+4,775%"
+        }
+      ],
+      "resultsNote": ""
+    },
+    {
+      "slug": "third-cut",
+      "client": "THIRD CUT",
+      "niche": "RETAIL",
+      "suburb": "Fitzroy",
+      "state": "VIC",
+      "year": "2025",
+      "metric": "SOLD OUT IN 48 HOURS",
+      "headline": "A LABEL, NOT A SHOP",
+      "brief": "Independent menswear label with a drop model and no launch content worth posting.",
+      "shot": [
+        "Fabric and stitch macro",
+        "Fit runs on the shop floor",
+        "Packing bench, hands only",
+        "Drop-day queue"
+      ],
+      "deliverables": "10 reels per drop, hooks, captions, posting schedule",
+      "reels": [
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Drop day"
+        },
+        {
+          "muxPlaybackId": "",
+          "youtubeUrl": "",
+          "src": "",
+          "poster": "",
+          "caption": "Stitch"
+        }
+      ],
+      "results": [
+        {
+          "label": "DROP SELL-THROUGH",
+          "before": "9 DAYS",
+          "after": "48 HRS",
+          "delta": "-78%"
+        },
+        {
+          "label": "EMAIL SIGN-UPS",
+          "before": "240",
+          "after": "1,930",
+          "delta": "+704%"
+        },
+        {
+          "label": "STORE VISITS",
+          "before": "—",
+          "after": "+38%",
+          "delta": "+38%"
+        }
+      ],
+      "resultsNote": ""
+    }
+  ],
+  "stats": [
+    {
+      "value": 12400000,
+      "suffix": "+",
+      "label": "VIEWS GENERATED",
+      "format": "compact"
+    },
+    {
+      "value": 640,
+      "suffix": "+",
+      "label": "REELS SHIPPED",
+      "format": "plain"
+    },
+    {
+      "value": 38,
+      "suffix": "%",
+      "label": "AVG FOLLOWER LIFT",
+      "format": "plain"
+    },
+    {
+      "value": 17,
+      "suffix": "",
+      "label": "CLIENTS ON RETAINER",
+      "format": "plain"
+    }
+  ],
+  "testimonial": {
+    "quote": "We stopped looking like a café with a phone and started looking like a brand. Bookings followed.",
+    "business": "PARAGRAPH COFFEE",
+    "suburb": "Surry Hills, NSW",
+    "person": "Venue Owner"
+  },
+  "kit": [
+    {
+      "cat": "CAMERA",
+      "item": "Sony FX3 + FX30 (B-cam)",
+      "spec": "4K 120P / S-LOG3"
+    },
+    {
+      "cat": "LENSES",
+      "item": "Sigma 24–70 f2.8 / Sony 35 f1.4 GM",
+      "spec": "FF PRIME + ZOOM"
+    },
+    {
+      "cat": "MACRO",
+      "item": "Laowa 24mm Probe",
+      "spec": "2:1 MACRO"
+    },
+    {
+      "cat": "MOVEMENT",
+      "item": "DJI RS4 Pro",
+      "spec": "3-AXIS GIMBAL"
+    },
+    {
+      "cat": "LIGHT",
+      "item": "Aputure 300X + 60D",
+      "spec": "BI-COLOUR HMI"
+    },
+    {
+      "cat": "MOD",
+      "item": "Light Dome III / Spotlight Mount",
+      "spec": "SOFT + HARD"
+    },
+    {
+      "cat": "AUDIO",
+      "item": "DJI Mic 2 / Rode NTG5",
+      "spec": "32-BIT FLOAT"
+    },
+    {
+      "cat": "POST",
+      "item": "DaVinci Resolve Studio",
+      "spec": "ACES / HDR"
+    }
+  ],
+  "team": [
+    {
+      "name": "A. MARUF",
+      "role": "FOUNDER / DIRECTOR",
+      "line": "Runs the shoot. Writes the hooks. Answers the phone.",
+      "photo": ""
+    },
+    {
+      "name": "TODO: NAME",
+      "role": "DIRECTOR OF PHOTOGRAPHY",
+      "line": "Lenses, lighting, movement. Never shoots flat.",
+      "photo": ""
+    },
+    {
+      "name": "TODO: NAME",
+      "role": "EDITOR / COLOURIST",
+      "line": "Overnight post. Grade, sound design, captions.",
+      "photo": ""
+    },
+    {
+      "name": "TODO: NAME",
+      "role": "STRATEGY",
+      "line": "Decides what gets posted, when, and why.",
+      "photo": ""
+    }
+  ]
+}

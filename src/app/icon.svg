@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <rect width="32" height="32" fill="#0A0A0A"/>
+  <!-- REC dot -->
+  <rect x="6" y="6" width="9" height="9" fill="#FF1A1A"/>
+  <!-- ODD mark -->
+  <rect x="19" y="6" width="3" height="3" fill="#FFE800"/>
+  <rect x="23" y="6" width="3" height="3" fill="#FFE800"/>
+  <rect x="19" y="10" width="7" height="3" fill="#FFE800"/>
+  <!-- underline bar -->
+  <rect x="6" y="19" width="20" height="4" fill="#FAFAFA"/>
+  <rect x="6" y="25" width="4" height="2" fill="#FAFAFA"/>
+  <rect x="12" y="25" width="4" height="2" fill="#FAFAFA"/>
+  <rect x="18" y="25" width="8" height="2" fill="#FAFAFA"/>
+</svg>

@@ -1,0 +1,1348 @@
+{
+  "site": {
+    "name": "REC ODD STUDIOS",
+    "tagline": "WE SHOOT THE ODD",
+    "cardHeadline": "WE BUILD THE ODDEST WEBSITES",
+    "shortDescription": "Websites for businesses in Australia and around the world, built in Sydney. Fixed price, live within a week, and yours to keep.",
+    "navCta": {
+      "label": "GET A QUOTE",
+      "href": "/book"
+    },
+    "email": "hello@recodd.studio",
+    "phone": "+61 400 000 000",
+    "instagram": "https://instagram.com/recoddstudios",
+    "instagramHandle": "@recoddstudios",
+    "tiktok": "https://tiktok.com/@recoddstudios",
+    "tiktokHandle": "@recoddstudios",
+    "abn": "42 932 607 408",
+    "abnNote": "",
+    "baseCity": "Sydney",
+    "baseState": "NSW",
+    "serviceArea": "Websites for businesses anywhere, from our base in Sydney. On-site filming and photography: Sydney metro, with travel across NSW and VIC on request.",
+    "hours": "Mon–Fri, 9:00–17:30 AEST",
+    "url": "https://www.recodd.com",
+    "emailPublic": false
+  },
+  "ticker": [
+    "SYDNEY BASED",
+    "WORKING WORLDWIDE",
+    "WEBSITES",
+    "FIXED PRICE",
+    "YOURS TO KEEP",
+    "CONTENT & VIDEO",
+    "WE SHOOT THE ODD"
+  ],
+  "nav": [
+    {
+      "label": "WEBSITES",
+      "href": "/websites",
+      "scene": "02"
+    },
+    {
+      "label": "PRICING",
+      "href": "/websites#pricing",
+      "scene": "03"
+    },
+    {
+      "label": "WORK",
+      "href": "/work",
+      "scene": "04"
+    },
+    {
+      "label": "VIDEO",
+      "href": "/services",
+      "scene": "05"
+    },
+    {
+      "label": "STUDIO",
+      "href": "/studio",
+      "scene": "06"
+    },
+    {
+      "label": "CONTACT",
+      "href": "/contact",
+      "scene": "07"
+    }
+  ],
+  "home": {
+    "show": {
+      "problem": false,
+      "whatWeBuild": false,
+      "video": false,
+      "work": true,
+      "numbers": false,
+      "testimonial": false,
+      "reviews": true,
+      "faq": true
+    },
+    "hero": {
+      "eyebrow": "SYDNEY BASED · WORKING WORLDWIDE",
+      "headline": "WE BUILD THE ODDEST WEBSITES",
+      "sub": "We write, design and build fast, phone-first websites for businesses in Australia and around the world. Fixed price, live within a week, and yours to keep.",
+      "primaryCta": {
+        "label": "GET A QUOTE",
+        "href": "/book"
+      },
+      "secondaryCta": {
+        "label": "SEE THE OPTIONS",
+        "href": "#pricing"
+      },
+      "trust": [
+        "From $1,000 for 3–5 pages",
+        "Live within a week",
+        "You own everything"
+      ],
+      "reel": {
+        "muxPlaybackId": "",
+        "youtubeUrl": "",
+        "src": "",
+        "poster": "",
+        "captions": "",
+        "note": "Set the showreel in Admin → Videos. An uploaded file runs through the hero shader; a YouTube link plays as a plain background."
+      }
+    },
+    "problem": {
+      "eyebrow": "WHY IT MATTERS",
+      "title": "WHERE A WEBSITE LETS A BUSINESS DOWN",
+      "cards": [
+        {
+          "index": "01",
+          "title": "THERE IS NOWHERE TO SEND PEOPLE",
+          "line": "A busy Instagram and a link in bio that goes to a dead page, or nothing at all."
+        },
+        {
+          "index": "02",
+          "title": "IT IS SLOW ON A PHONE",
+          "line": "Most visitors arrive on a phone, one-handed. A slow page loses them before they see anything."
+        },
+        {
+          "index": "03",
+          "title": "NOBODY CAN BOOK",
+          "line": "No prices, no form, no booking. People who were ready to act go somewhere easier."
+        }
+      ]
+    },
+    "services": {
+      "eyebrow": "WHAT WE BUILD",
+      "title": "FOUR THINGS. DONE PROPERLY.",
+      "cells": [
+        {
+          "code": "WEB-01",
+          "title": "LANDING PAGES",
+          "line": "One page that answers what you do, what it costs and how to book."
+        },
+        {
+          "code": "WEB-02",
+          "title": "FULL WEBSITES",
+          "line": "Up to six pages. Menus, services, listings, booking — the lot."
+        },
+        {
+          "code": "WEB-03",
+          "title": "REBUILDS",
+          "line": "Keep the content that works. Replace everything else."
+        },
+        {
+          "code": "WEB-04",
+          "title": "CARE & HOSTING",
+          "line": "We host it, back it up and make your small changes every month."
+        }
+      ]
+    },
+    "pricing": {
+      "eyebrow": "WEBSITE PRICE",
+      "title": "TWO WEBSITES. TWO PRICES.",
+      "sub": "Fixed price, quoted before we start. No hourly rates and no surprise invoices.",
+      "link": "FULL DETAIL ON EVERY BUILD",
+      "oneOffLabel": "ONE-OFF BUILDS",
+      "entryLabel": "",
+      "addOns": {
+        "eyebrow": "OPTIONAL, MONTHLY",
+        "title": "ADD IF YOU WANT THEM",
+        "note": "Neither is required. Every build works without them.",
+        "content": {
+          "name": "CONTENT & VIDEO",
+          "line": "Short-form video and photos, filmed at your business for the website and your socials.",
+          "cta": "ABOUT VIDEO",
+          "href": "/services"
+        }
+      }
+    },
+    "oneShoot": {
+      "eyebrow": "CONTENT & VIDEO",
+      "title": "ONE SHOOT. ONE MONTH.",
+      "sub": "We also shoot and edit short-form video. Two to three hours on site, eight or more pieces of content, booked with a website or on its own.",
+      "steps": [
+        {
+          "t": "00:00",
+          "label": "WE ARRIVE",
+          "line": "Lights, gimbal, audio. We work around service."
+        },
+        {
+          "t": "00:45",
+          "label": "THE ROOM",
+          "line": "Exteriors, interiors, detail. The place at its best hour."
+        },
+        {
+          "t": "01:30",
+          "label": "THE PRODUCT",
+          "line": "Macro, motion, steam, pour. The money shots."
+        },
+        {
+          "t": "02:15",
+          "label": "THE PEOPLE",
+          "line": "Staff, hands, faces. One talking head if you want it."
+        },
+        {
+          "t": "02:45",
+          "label": "WE LEAVE",
+          "line": "You go back to work. We start the edit."
+        },
+        {
+          "t": "07:00",
+          "label": "8+ VIDEOS",
+          "line": "A month of content, delivered ready to post."
+        }
+      ],
+      "frames": {
+        "enabled": false,
+        "count": 48,
+        "pattern": "/footage/scrub/frame-{n}.jpg",
+        "note": "Optional. Turn on once a 48-frame JPEG sequence exists at the pattern path; until then the section draws itself."
+      }
+    },
+    "numbers": {
+      "eyebrow": "NUMBERS",
+      "title": "RECEIPTS",
+      "note": "",
+      "stats": [
+        {
+          "value": 0,
+          "suffix": "",
+          "label": "",
+          "format": "plain"
+        }
+      ]
+    },
+    "testimonial": {
+      "label": "",
+      "quote": "",
+      "business": "",
+      "suburb": "",
+      "person": ""
+    },
+    "cta": {
+      "title": "READY TO BUILD?",
+      "line": "Tell us about the business and we will come back within one business day with a price and a start date.",
+      "label": "GET A QUOTE",
+      "href": "/book",
+      "secondaryLabel": "SEE THE OPTIONS",
+      "secondaryHref": "/websites#pricing"
+    },
+    "process": {
+      "eyebrow": "HOW IT WORKS",
+      "title": "FOUR STEPS TO LIVE"
+    },
+    "faq": {
+      "eyebrow": "QUESTIONS",
+      "title": "BEFORE YOU ASK",
+      "link": "MORE ON HOW A BUILD WORKS"
+    },
+    "reviews": {
+      "eyebrow": "REVIEWS",
+      "title": "WHAT CLIENTS SAY",
+      "items": [
+        {
+          "quote": "",
+          "person": "",
+          "role": "",
+          "business": "",
+          "siteUrl": ""
+        }
+      ]
+    },
+    "workPicks": [
+      "dhakahype",
+      "chocohive",
+      "tomi-watch"
+    ]
+  },
+  "work": {
+    "eyebrow": "SELECTED WORK",
+    "title": "THE WORK",
+    "sub": "Websites and content. Scroll sideways.",
+    "empty": {
+      "title": "WORK, AS IT'S FINISHED",
+      "line": "Finished websites and content are published here. In the meantime, the clearest way to judge a build is to see exactly what goes into one and what it costs.",
+      "primaryLabel": "SEE WHAT A BUILD INCLUDES",
+      "primaryHref": "/websites",
+      "secondaryLabel": "GET A QUOTE",
+      "secondaryHref": "/book"
+    },
+    "filters": [
+      "ALL",
+      "HOSPITALITY",
+      "FITNESS",
+      "BEAUTY",
+      "AUTO",
+      "PROPERTY",
+      "RETAIL",
+      "EVENTS",
+      "STUDIO",
+      "WEB APP"
+    ],
+    "projects": [
+      {
+        "slug": "studio-sample",
+        "published": false,
+        "label": "STUDIO SAMPLE",
+        "client": "SAMPLE NAME",
+        "niche": "HOSPITALITY",
+        "suburb": "Sydney",
+        "state": "NSW",
+        "year": "2026",
+        "metric": "",
+        "headline": "ONE LINE ON WHAT THIS SAMPLE SHOWS",
+        "brief": "What the sample is and who it was made for. Self-initiated work is labelled Studio sample or Concept work, never client work.",
+        "siteUrl": "",
+        "cover": "",
+        "shot": [
+          "What went into it, one line per item"
+        ],
+        "deliverables": "",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      },
+      {
+        "slug": "dhakahype",
+        "published": true,
+        "label": "",
+        "client": "DHAKAHYPE",
+        "niche": "EVENTS",
+        "suburb": "Dhaka",
+        "state": "BD",
+        "year": "2026",
+        "metric": "",
+        "headline": "What's on in Dhaka this week, in one place.",
+        "brief": "DhakaHype lists the concerts, melas, screenings, comedy, sports and workshops happening in Dhaka. Visitors browse by category, calendar or map, and organisers can submit their own events.",
+        "siteUrl": "https://www.dhakahype.com/",
+        "cover": "/samples/dhakahype.jpg",
+        "shot": [
+          "Calendar and map views of what's on",
+          "Category filters for concerts, melas, screenings, comedy, sports and workshops",
+          "A submit-your-event button for organisers",
+          "Sign-in with a personal weekend plan"
+        ],
+        "deliverables": "Design, build and writing",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      },
+      {
+        "slug": "abashik",
+        "published": true,
+        "label": "",
+        "client": "ABASHIK",
+        "niche": "HOSPITALITY",
+        "suburb": "Bangladesh",
+        "state": "",
+        "year": "2026",
+        "metric": "",
+        "headline": "Hotel booking across Bangladesh.",
+        "brief": "Abashik is a booking platform for hotels and stays across Bangladesh. Guests search by city, dates and number of guests, and pay by bKash, Nagad or card.",
+        "siteUrl": "https://abashikhotels.lovable.app/",
+        "cover": "/samples/abashik.jpg",
+        "shot": [
+          "Search by city, dates, guests and rooms",
+          "Browse by city and by kind of trip",
+          "Payment by bKash, Nagad or card",
+          "A language switch and a list-your-property path for hotels"
+        ],
+        "deliverables": "Design, build and writing",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      },
+      {
+        "slug": "tomi-watch",
+        "published": true,
+        "label": "STUDIO SAMPLE",
+        "client": "TOMI WATCH",
+        "niche": "RETAIL",
+        "suburb": "Bangladesh",
+        "state": "",
+        "year": "2026",
+        "metric": "",
+        "headline": "A watch store with a dark, premium feel.",
+        "brief": "Tomi Watch Bangladesh sells classic, chronograph, dress and sport watches. The store opens on a rotating hero, then moves to shop-by-style, bestsellers and order tracking.",
+        "siteUrl": "https://tomiwatch.lovable.app/",
+        "cover": "/samples/tomi-watch.jpg",
+        "shot": [
+          "Rotating hero for the lead watches",
+          "Shop by style: classic, chronograph, dress and sport",
+          "Bestsellers grid with prices in taka",
+          "Cart and order tracking"
+        ],
+        "deliverables": "Design, build and writing",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      },
+      {
+        "slug": "lost-apparels",
+        "published": true,
+        "label": "STUDIO SAMPLE",
+        "client": "LOST APPARELS",
+        "niche": "RETAIL",
+        "suburb": "Dhaka",
+        "state": "BD",
+        "year": "2026",
+        "metric": "",
+        "headline": "A streetwear store for Y2K oversized tees and baggy pants.",
+        "brief": "LOST Apparels sells heavyweight oversized tees, baggy pants, shirts and outerwear, made in Dhaka. The store is stark black-and-white editorial, with a shop, order tracking and cash on delivery.",
+        "siteUrl": "https://lostclo.lovable.app/",
+        "cover": "/samples/lost-apparels.jpg",
+        "shot": [
+          "Editorial hero built around one look",
+          "Shop and collection pages",
+          "Order tracking",
+          "Cash on delivery"
+        ],
+        "deliverables": "Design, build and writing",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      },
+      {
+        "slug": "chocohive",
+        "published": true,
+        "label": "",
+        "client": "CHOCO HIVE",
+        "niche": "RETAIL",
+        "suburb": "Bangladesh",
+        "state": "",
+        "year": "2026",
+        "metric": "",
+        "headline": "An online shop for imported chocolate, snacks and drinks.",
+        "brief": "Choco Hive sells chocolates, chips and drinks online in Bangladesh. The home page leads with what is newly in stock, then brands and categories, with order tracking and WhatsApp one tap away.",
+        "siteUrl": "https://chocohivebd.com/",
+        "cover": "/samples/chocohive.jpg",
+        "shot": [
+          "Featured banners for what's newly in stock",
+          "Shop by brand and by category",
+          "Order tracking and customer accounts",
+          "A WhatsApp button on every page"
+        ],
+        "deliverables": "Design, build and writing",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      },
+      {
+        "slug": "shastarobux",
+        "published": true,
+        "label": "",
+        "client": "SHASTAROBUX",
+        "niche": "RETAIL",
+        "suburb": "Bangladesh",
+        "state": "",
+        "year": "2026",
+        "metric": "",
+        "headline": "A Robux and game-item marketplace for Bangladesh.",
+        "brief": "ShastaRobux sells Robux, limited items and game bundles to players in Bangladesh. The site is a dark storefront with search, collections, a cart and a help button on every page.",
+        "siteUrl": "https://shastarobux.com/",
+        "cover": "/samples/shastarobux.jpg",
+        "shot": [
+          "Storefront with search and a cart",
+          "Robux packs priced in taka",
+          "Marketplace and tutorial sections",
+          "A help button on every page"
+        ],
+        "deliverables": "Design, build and writing",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      },
+      {
+        "slug": "wandering-penguin",
+        "published": true,
+        "label": "STUDIO SAMPLE",
+        "client": "WANDERING PENGUIN STUDIOS",
+        "niche": "STUDIO",
+        "suburb": "",
+        "state": "",
+        "year": "2026",
+        "metric": "",
+        "headline": "A studio site for web, software, games and marketing.",
+        "brief": "Wandering Penguin Studios offers websites, software, mobile games and marketing from one team. The site is a clean, type-led pitch that points to one action: a free consultation.",
+        "siteUrl": "https://wanderingpenguin.lovable.app/",
+        "cover": "/samples/wandering-penguin.jpg",
+        "shot": [
+          "Type-led hero with one call to action",
+          "Services, work and about sections",
+          "A free-consultation button in the header"
+        ],
+        "deliverables": "Design, build and writing",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      },
+      {
+        "slug": "our-friend-sabbir",
+        "published": true,
+        "label": "PERSONAL PROJECT",
+        "client": "OUR FRIEND SABBIR",
+        "niche": "WEB APP",
+        "suburb": "",
+        "state": "",
+        "year": "2026",
+        "metric": "",
+        "headline": "A one-screen group chat, made for one friend.",
+        "brief": "A small web app built for a friend: his friends are in the chat whenever he opens it. One screen and one message box.",
+        "siteUrl": "https://ourfriendsabbir.lovable.app/",
+        "cover": "/samples/our-friend-sabbir.jpg",
+        "shot": [
+          "A single-screen chat interface",
+          "A support link in the header"
+        ],
+        "deliverables": "Design, build and writing",
+        "reels": [
+          {
+            "muxPlaybackId": "",
+            "youtubeUrl": "",
+            "src": "",
+            "poster": "",
+            "caption": ""
+          }
+        ],
+        "results": [
+          {
+            "label": "",
+            "before": "",
+            "after": "",
+            "delta": ""
+          }
+        ],
+        "resultsNote": ""
+      }
+    ],
+    "homeSub": "Live sites. Open any of them and click around."
+  },
+  "services": {
+    "eyebrow": "VIDEO & CONTENT — NOT OPEN FOR BOOKINGS YET",
+    "title": "VIDEO FOR YOUR BUSINESS",
+    "sub": "Short-form video and content, filmed at your business and edited for you. We are not taking video bookings yet. Tell us you are interested and we will contact you when we open.",
+    "process": [
+      {
+        "step": "01",
+        "name": "IDEA",
+        "line": "We audit your feed and your competitors, then write the month: hooks, angles, shot list. You approve before anyone picks up a camera.",
+        "detail": [
+          "Feed and competitor audit",
+          "Monthly content plan",
+          "Hook writing",
+          "Shot list sign-off"
+        ]
+      },
+      {
+        "step": "02",
+        "name": "SHOOT",
+        "line": "Two to three hours on site, with a gimbal and our own lighting and audio. We work around your service, not through it.",
+        "detail": [
+          "2–3 hours on site",
+          "Our own lighting",
+          "Gimbal and dedicated audio",
+          "Staff, product, room, B-roll"
+        ]
+      },
+      {
+        "step": "03",
+        "name": "EDIT",
+        "line": "We edit straight after the shoot: colour, sound design, captions, hook cards. First cuts land within 24–48 hours.",
+        "detail": [
+          "First cuts in 24–48 hours",
+          "Grade and sound design",
+          "Burned-in captions",
+          "Sent to you to review"
+        ]
+      },
+      {
+        "step": "04",
+        "name": "DELIVER",
+        "line": "Files, captions and a posting order in a shared folder. Or we post it for you and send the numbers at month end.",
+        "detail": [
+          "Ready-to-post exports",
+          "Captions and hashtags",
+          "Posting schedule",
+          "Monthly reporting"
+        ]
+      }
+    ],
+    "pricing": {
+      "show": false,
+      "currency": "AUD",
+      "gstNote": "All prices in AUD. Monthly. No lock-in after the first 3 months.",
+      "tiers": [
+        {
+          "name": "STARTER",
+          "price": 750,
+          "period": "/MO",
+          "line": "For one venue finding its feet.",
+          "features": [
+            "1 filming session per month",
+            "4–6 finished reels",
+            "Hooks + captions written",
+            "Monthly content plan",
+            "2 revision rounds"
+          ],
+          "cta": "BOOK STARTER",
+          "flag": null
+        },
+        {
+          "name": "GROWTH",
+          "price": 1250,
+          "period": "/MO",
+          "line": "More shoots, more to post.",
+          "features": [
+            "2 filming sessions per month",
+            "8 finished reels",
+            "Full content strategy",
+            "Hooks + captions written",
+            "Monthly performance reporting",
+            "Priority turnaround"
+          ],
+          "cta": "BOOK GROWTH",
+          "flag": "TWO SHOOTS A MONTH"
+        },
+        {
+          "name": "PREMIUM",
+          "price": 1750,
+          "period": "/MO",
+          "line": "We run the whole channel.",
+          "features": [
+            "2–3 filming sessions per month",
+            "12–15 finished reels",
+            "Full social management",
+            "Posting + community replies",
+            "Paid-ad cutdowns",
+            "Monthly strategy call"
+          ],
+          "cta": "BOOK PREMIUM",
+          "flag": null
+        }
+      ]
+    },
+    "session": {
+      "title": "WHAT A SESSION ACTUALLY INCLUDES",
+      "line": "Two to three hours, one crew, eight or more finished videos.",
+      "items": [
+        {
+          "code": "A",
+          "title": "EXTERIORS",
+          "line": "Street approach, signage, the walk in. Shot at the right hour, not the convenient one."
+        },
+        {
+          "code": "B",
+          "title": "INTERIORS",
+          "line": "The room empty and the room full. Wide, mid, detail."
+        },
+        {
+          "code": "C",
+          "title": "STAFF",
+          "line": "Hands, faces, service. Real people working, not posing."
+        },
+        {
+          "code": "D",
+          "title": "PRODUCT",
+          "line": "Macro, motion, pour, steam, texture. The shots that sell."
+        },
+        {
+          "code": "E",
+          "title": "PREP",
+          "line": "Shot list, hook angles and schedule locked before we arrive."
+        },
+        {
+          "code": "F",
+          "title": "B-ROLL",
+          "line": "A deep bank of cutaways so months two and three never look thin."
+        },
+        {
+          "code": "G",
+          "title": "TALKING HEAD",
+          "line": "One owner or staff piece per session, lit and prompted."
+        }
+      ]
+    },
+    "faq": [
+      {
+        "q": "CAN I BOOK VIDEO NOW?",
+        "a": "Not yet. We are not taking video bookings at the moment. Send an enquiry with video selected and we will contact you when we open."
+      },
+      {
+        "q": "HOW FAST IS TURNAROUND?",
+        "a": "First cuts land within 24–48 hours of the shoot. We start the edit straight away, so a Tuesday shoot is usually back with you by Thursday."
+      },
+      {
+        "q": "WHO OWNS THE FOOTAGE?",
+        "a": "You do. Full commercial usage rights to every delivered file, in perpetuity, across organic and paid. We keep the right to show the work in our own portfolio unless you ask us not to."
+      },
+      {
+        "q": "DO YOU TRAVEL FOR SHOOTS?",
+        "a": "For filming and photography on site, Sydney metro is included. Regional NSW and Melbourne are quoted per trip at cost plus a half-day rate. Websites don't depend on location: we build them for businesses anywhere."
+      },
+      {
+        "q": "DO YOU BUILD WEBSITES TOO?",
+        "a": "Yes, websites are our main work. A website of three to five pages is $1,000, one-off. The Flagship build, up to ten pages, is $3,500. Maintenance is optional at $125 a month."
+      }
+    ],
+    "faqWhenOnSale": [
+      {
+        "q": "HOW MANY REVISIONS?",
+        "a": "Two rounds per video on every plan. Beyond that we bill hourly, but it almost never happens — the shot list is signed off before we shoot."
+      },
+      {
+        "q": "IS THERE A LOCK-IN CONTRACT?",
+        "a": "Three months minimum — short-form needs that long to show a pattern. After that it is month to month, 30 days' notice."
+      },
+      {
+        "q": "WHAT IF WE ALREADY HAVE FOOTAGE?",
+        "a": "We will cut it. Edit-only retainers start at $450/mo. Tell us what you have in the enquiry form."
+      }
+    ],
+    "cta": {
+      "title": "WANT VIDEO?",
+      "line": "We are not taking video bookings yet. Tell us about the business and we will contact you when we open.",
+      "label": "REGISTER INTEREST",
+      "href": "/contact?need=video"
+    }
+  },
+  "studio": {
+    "eyebrow": "STUDIO",
+    "title": "SMALL STUDIO. ODD HOURS.",
+    "story": [
+      {
+        "h": "A SMALL STUDIO, ON PURPOSE",
+        "p": "Recodd is three people. Maruf builds the websites, Raihan looks after sales and operations, and Saif makes the video. You deal with us directly."
+      },
+      {
+        "h": "WEBSITES FIRST",
+        "p": "Websites are our main work: three to five page sites for business owners in Australia and beyond, built in Sydney. Fixed price, quoted before we start, and yours to keep once it is live."
+      },
+      {
+        "h": "WE SHOOT THE ODD",
+        "p": "Video is the other half of the studio, and it is not open for bookings yet. Every business has a strange angle: the light at 6am, the hands that have done it ten thousand times, the machine nobody films. We look for that first, for the site and for your socials."
+      }
+    ],
+    "team": [
+      {
+        "name": "MARUF",
+        "role": "WEB DEVELOPMENT",
+        "line": "Builds the websites.",
+        "photo": ""
+      },
+      {
+        "name": "RAIHAN",
+        "role": "SALES & OPERATIONS",
+        "line": "Takes your enquiry and keeps the job moving.",
+        "photo": ""
+      },
+      {
+        "name": "SAIF",
+        "role": "VIDEO",
+        "line": "Films and edits the video.",
+        "photo": ""
+      }
+    ],
+    "different": [
+      {
+        "n": "01",
+        "h": "FIXED PRICE, UP FRONT",
+        "p": "Quoted before we start. No hourly rates and no surprise invoices."
+      },
+      {
+        "n": "02",
+        "h": "YOURS TO KEEP",
+        "p": "The site, the domain, the content and the images are yours. Nothing is locked to a platform you cannot leave."
+      },
+      {
+        "n": "03",
+        "h": "SITE AND VIDEO, ONE STUDIO",
+        "p": "The website and the video come from the same three people, so the two are made to fit. Video is not open for bookings yet."
+      }
+    ],
+    "kit": {
+      "show": false,
+      "title": "KIT LIST",
+      "note": "",
+      "rows": [
+        {
+          "cat": "CAMERA",
+          "item": "iPhone 17 Pro ×2",
+          "spec": ""
+        },
+        {
+          "cat": "MOVEMENT",
+          "item": "DJI Osmo gimbal",
+          "spec": ""
+        },
+        {
+          "cat": "AUDIO",
+          "item": "DJI Mic 2",
+          "spec": ""
+        },
+        {
+          "cat": "LIGHT",
+          "item": "NEEWER 660 bi-colour LED panels ×2",
+          "spec": ""
+        },
+        {
+          "cat": "EDIT",
+          "item": "Adobe Premiere Pro",
+          "spec": ""
+        }
+      ]
+    }
+  },
+  "contact": {
+    "eyebrow": "CONTACT",
+    "title": "START A PROJECT",
+    "sub": "Tell us what you need. We reply within one Australian business day.",
+    "industries": [
+      "HOSPITALITY / CAFÉ / RESTAURANT",
+      "FITNESS / GYM / STUDIO",
+      "BEAUTY / BARBER / SALON",
+      "AUTOMOTIVE / DETAILING",
+      "REAL ESTATE / PROPERTY",
+      "RETAIL / FASHION",
+      "OTHER"
+    ],
+    "budgets": [
+      "ONE-OFF WEBSITE — ABOUT $1,000",
+      "ONE-OFF WEBSITE — FLAGSHIP, $3,500",
+      "MONTHLY CARE OR CONTENT — UNDER $750/MONTH",
+      "MONTHLY CARE OR CONTENT — $750+/MONTH",
+      "NOT SURE YET"
+    ],
+    "states": [
+      "NSW",
+      "VIC",
+      "QLD",
+      "WA",
+      "SA",
+      "TAS",
+      "ACT",
+      "NT"
+    ],
+    "success": "RECEIVED — WE'LL BE IN TOUCH WITHIN ONE BUSINESS DAY",
+    "sidePanel": {
+      "title": "FIND US",
+      "note": "We reply in Australian business hours."
+    },
+    "needs": [
+      "WEBSITE BUILD",
+      "WEBSITE REBUILD",
+      "WEBSITE + CONTENT",
+      "CONTENT / VIDEO",
+      "NOT SURE YET"
+    ],
+    "budgetLabel": "BUDGET",
+    "messageLabel": "TELL US ABOUT THE PROJECT"
+  },
+  "footer": {
+    "madeIn": "MADE IN AUSTRALIA",
+    "legal": [
+      {
+        "label": "PRIVACY POLICY",
+        "href": "/privacy"
+      },
+      {
+        "label": "TERMS",
+        "href": "/terms"
+      }
+    ]
+  },
+  "website": {
+    "eyebrow": "WEB DESIGN & BUILD",
+    "title": "BUILT TO BE USED, NOT ADMIRED",
+    "sub": "A website has one job: help someone who heard about you take the next step. Everything else is decoration.",
+    "kicker": "EVERY BUILD IS WRITTEN, DESIGNED AND BUILT BY US",
+    "points": [
+      {
+        "code": "W-01",
+        "title": "ONE THUMB, NO PINCHING",
+        "line": "Designed on a phone screen before a desktop one, because that is where your customers are."
+      },
+      {
+        "code": "W-02",
+        "title": "BOOK, ORDER, ENQUIRE",
+        "line": "Hooked into whatever you already run — Square, Resy, Mindbody, Shopify, or a plain form."
+      },
+      {
+        "code": "W-03",
+        "title": "SET UP FOR GOOGLE AND MAPS",
+        "line": "Local schema, suburb pages and a Google Business profile that actually matches the site."
+      }
+    ],
+    "tiers": [
+      {
+        "name": "WEBSITE",
+        "price": 1000,
+        "period": "ONCE",
+        "line": "Three to five pages, written, designed and built for you.",
+        "features": [
+          "3 to 5 pages",
+          "Your photos, menu or services",
+          "Booking or enquiry form",
+          "Copywriting included",
+          "Live within a week"
+        ],
+        "cta": "GET A QUOTE",
+        "flag": null
+      },
+      {
+        "name": "FLAGSHIP",
+        "price": 3500,
+        "period": "ONCE",
+        "line": "The full build. Up to ten pages with custom animation, booking or a shop, and a site you can edit yourself.",
+        "features": [
+          "Up to 10 pages",
+          "Custom animation made for your brand",
+          "Online booking or shop",
+          "Edit text, prices and photos yourself",
+          "Logo and brand colours",
+          "Google setup",
+          "Copywriting included",
+          "Unlimited changes before launch",
+          "Priority support",
+          "3 months of maintenance included",
+          "Live in two weeks",
+          "Photo shoot on site available as an extra"
+        ],
+        "cta": "GET A QUOTE",
+        "flag": "TOP OF THE LINE"
+      },
+      {
+        "name": "MAINTENANCE",
+        "price": 125,
+        "period": "/MO",
+        "line": "Optional. We host it and make your small changes.",
+        "features": [
+          "Hosting",
+          "Small changes"
+        ],
+        "cta": "ADD MAINTENANCE",
+        "flag": null
+      }
+    ],
+    "bundle": "",
+    "gstNote": "All prices in Australian dollars. You pay after you have seen the preview of your website.",
+    "mock": {
+      "url": "dhakahype.com",
+      "image": "/samples/dhakahype.jpg",
+      "imageMobile": "/samples/dhakahype-phone.jpg",
+      "label": "DhakaHype, a client project. We designed, built and wrote it."
+    }
+  },
+  "landing": {
+    "hero": {
+      "eyebrow": "WEBSITES, BUILT IN SYDNEY",
+      "headline": "Get a price for your website.",
+      "sub": "Tell us what the business does. We reply within one business day with a price and a start date. Nothing is booked or charged by asking.",
+      "primaryCta": "Get a free quote",
+      "secondaryCta": "See prices",
+      "trust": [
+        "Sydney based",
+        "Live within a week",
+        "Fixed price, no surprises",
+        "Yours to keep"
+      ]
+    },
+    "problem": {
+      "show": false,
+      "title": "Is your website letting you down?",
+      "items": [
+        "People look you up, find nothing useful, and move on to the next business.",
+        "Your posts get views, but the link in your bio goes nowhere that takes a booking.",
+        "Your site looks wrong on a phone, so people assume the business is out of date.",
+        "It is slow, and people leave before they have seen what you do."
+      ],
+      "closer": "Each of those is a problem a good website is built to fix."
+    },
+    "gains": {
+      "show": false,
+      "title": "What a good website does for a business",
+      "sub": "It answers the questions people have before they contact you, and it does it at any hour.",
+      "items": [
+        {
+          "n": "01",
+          "title": "Easier to find",
+          "line": "Someone searches “barber near me” or “café in Surry Hills”. A site set up properly for Google and Maps gives you a fair chance of being the one they find."
+        },
+        {
+          "n": "02",
+          "title": "Somewhere to send people",
+          "line": "Social posts, Google listings and word of mouth all send people somewhere. Send them to a page that shows your prices and takes the booking."
+        },
+        {
+          "n": "03",
+          "title": "Open after hours",
+          "line": "Plenty of people browse in the evening. A website can take enquiries, bookings and orders when you are closed."
+        },
+        {
+          "n": "04",
+          "title": "Looks like the business you are",
+          "line": "A sharp, current site makes a business look established, so people judge you on your work and not on an out-of-date page."
+        },
+        {
+          "n": "05",
+          "title": "A one-off cost",
+          "line": "Ads stop the day you stop paying. A website is a fixed, one-off price, and it gives every ad you do run somewhere useful to land."
+        },
+        {
+          "n": "06",
+          "title": "Fewer phone calls about the basics",
+          "line": "Prices, hours, location, menu and FAQs are answered before anyone picks up the phone."
+        }
+      ]
+    },
+    "calculator": {
+      "show": false,
+      "title": "Run your own numbers",
+      "sub": "Move the sliders to match your own estimates. This is arithmetic on your figures, not a forecast.",
+      "spendLabel": "What an average customer spends",
+      "spendDefault": 80,
+      "customersLabel": "Extra customers a week, by your own estimate",
+      "customersDefault": 3,
+      "resultLabel": "What that adds up to in a year",
+      "paybackLabel": "would be covered in",
+      "note": "An example to help you think it through, not a promise. Your numbers depend on your business, your market and how many people already look for you."
+    },
+    "value": {
+      "title": "What you get",
+      "items": [
+        {
+          "n": "01",
+          "title": "Designed on a phone first",
+          "line": "We lay each page out on a phone screen, then widen it for a laptop."
+        },
+        {
+          "n": "02",
+          "title": "Set up to be found",
+          "line": "Set up properly for Google and Maps, with the suburbs you actually serve."
+        }
+      ]
+    },
+    "steps": {
+      "title": "How it works",
+      "items": [
+        {
+          "n": "1",
+          "title": "A 10 minute call",
+          "line": "What the business does, and what you want a visitor to do: book, order, call or enquire."
+        },
+        {
+          "n": "2",
+          "title": "We write, design and build",
+          "line": "You see a real working version before it goes live, and we change whatever you want changed."
+        },
+        {
+          "n": "3",
+          "title": "We launch it",
+          "line": "Live on your domain, set up for Google, with a short walkthrough."
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Simple, fixed pricing",
+      "sub": "All prices in Australian dollars. You pay after you have seen the preview of your website. The maintenance plan is optional and monthly.",
+      "note": ""
+    },
+    "proof": {
+      "title": "What clients say",
+      "quote": "",
+      "person": "",
+      "business": "",
+      "suburb": ""
+    },
+    "faq": {
+      "title": "Common questions"
+    },
+    "cta": {
+      "title": "Let’s get your site built.",
+      "sub": "Tell us a little about the business and we will come back within one business day with a price and a start date.",
+      "reassurance": "No obligation and no sales pressure. A real person reads every enquiry."
+    },
+    "form": {
+      "title": "Get a free quote",
+      "submit": "Send my enquiry",
+      "success": "Thanks, we have it. We will be in touch within one business day.",
+      "needs": [
+        "A new website",
+        "A rebuild of my old site",
+        "Not sure yet"
+      ],
+      "budgets": [
+        "Website, $1,000",
+        "Flagship, $3,500",
+        "Not sure yet"
+      ],
+      "budgetLabel": "Budget for the build (one-off)",
+      "messageLabel": "Anything else we should know?"
+    },
+    "areaLabel": "Where we work"
+  },
+  "websites": {
+    "eyebrow": "WEB DESIGN & BUILD",
+    "title": "WEBSITES THAT DO A JOB",
+    "sub": "A website is not a brochure. It is where someone who heard about you finds out what you do, what it costs and how to book.",
+    "intro": [
+      {
+        "h": "WHAT THE PAGES ARE FOR",
+        "p": "A small business site usually needs a home page, a page for what you sell and what it costs, and a way to get in touch. We work out the three to five pages with you on the first call."
+      },
+      {
+        "h": "YOU OWN IT",
+        "p": "The site, the domain, the content and the images are yours. No monthly ransom to keep it online, and nothing locked to a platform you cannot leave."
+      }
+    ],
+    "included": {
+      "title": "WHAT EVERY BUILD INCLUDES",
+      "items": [
+        {
+          "code": "A",
+          "title": "THE WRITING",
+          "line": "We write the words. Most sites fail on copy, not design."
+        },
+        {
+          "code": "B",
+          "title": "MOBILE FIRST",
+          "line": "Designed on a phone screen before a desktop one, because that is where your customers are."
+        },
+        {
+          "code": "C",
+          "title": "BOOKING OR ENQUIRY",
+          "line": "Hooked into what you already use — Square, Resy, Mindbody, Shopify, or a plain form to your inbox."
+        },
+        {
+          "code": "D",
+          "title": "FOUND ON GOOGLE",
+          "line": "Local search set up properly: suburb pages, business schema, a Maps profile that matches."
+        },
+        {
+          "code": "E",
+          "title": "LAUNCH AND HANDOVER",
+          "line": "We point the domain, set up email forwarding, and walk you through it once it is live."
+        }
+      ]
+    },
+    "process": {
+      "title": "HOW A BUILD RUNS",
+      "items": [
+        {
+          "n": "01",
+          "title": "CALL",
+          "line": "Ten minutes. What the business does, who it serves, and the one action the site has to produce."
+        },
+        {
+          "n": "02",
+          "title": "DRAFT",
+          "line": "We write the page and lay it out. You see a real working version, not a picture of one."
+        },
+        {
+          "n": "03",
+          "title": "CHANGES",
+          "line": "You see the preview first. Say what you want different and we change it."
+        },
+        {
+          "n": "04",
+          "title": "LAUNCH",
+          "line": "Live on your domain and set up for Google. We walk you through it."
+        }
+      ]
+    },
+    "timeline": "A website is live within a week of the first call, once we have your photos and content. The Flagship build takes two weeks.",
+    "faq": [
+      {
+        "q": "WILL A WEBSITE BRING IN MORE BUSINESS?",
+        "a": "Nobody can honestly promise that, and we will not. What a good site does is remove the reasons people give up: it loads quickly, shows your prices and makes it easy to book or enquire. Most people check a business online before they visit, call or book, so that first look matters."
+      },
+      {
+        "q": "HOW LONG DOES IT TAKE?",
+        "a": "A website of three to five pages is live within a week of the first call. The Flagship build takes two weeks. The thing that slows a build down is almost always waiting on photos and content from your end — we will tell you exactly what we need on day one."
+      },
+      {
+        "q": "DO I OWN THE SITE?",
+        "a": "Yes. The site, the domain and everything on it belongs to you. If you ever want to move it elsewhere or have someone else work on it, you can, and we will hand over everything needed."
+      },
+      {
+        "q": "WHAT ABOUT HOSTING AND DOMAINS?",
+        "a": "Hosting is included in the optional maintenance plan at $125 a month. The Flagship build includes the first three months. Without it, we set the site up on your own hosting account and you pay the host directly. If you already own a domain, we point it at the new site at no extra cost."
+      },
+      {
+        "q": "WHAT IF I ALREADY HAVE A WEBSITE?",
+        "a": "We can rebuild it. We keep whatever works — your content, your photos, your domain — and replace the rest. We also set up redirects so existing links keep working."
+      },
+      {
+        "q": "DO YOU DO CONTENT AND VIDEO TOO?",
+        "a": "Not yet. Short-form video and content is on the way. Choose video in the enquiry form and we will contact you when we open."
+      }
+    ],
+    "cta": {
+      "title": "READY TO BUILD?",
+      "line": "Tell us about the business and we will come back within one business day with a price and a start date.",
+      "label": "GET A QUOTE"
+    }
+  },
+  "copyVersions": {
+    "landing": 7,
+    "home": 7,
+    "website": 7,
+    "contact": 7,
+    "nav": 2,
+    "ticker": 6,
+    "site.shortDescription": 7,
+    "site.cardHeadline": 3,
+    "site.serviceArea": 2,
+    "home.hero.eyebrow": 2,
+    "home.hero.headline": 2,
+    "home.hero.sub": 2,
+    "landing.hero.eyebrow": 1,
+    "site.url": 1,
+    "websites": 4,
+    "services.eyebrow": 2,
+    "services.title": 2,
+    "services.sub": 2,
+    "services.process": 2,
+    "services.pricing": 3,
+    "services.faq": 6,
+    "studio.title": 1,
+    "studio.story": 5,
+    "studio.different": 2,
+    "work.eyebrow": 1,
+    "work.title": 1,
+    "work.sub": 1,
+    "services.session": 1,
+    "studio.team": 1,
+    "site.abn": 1
+  }
+}
